@@ -9,24 +9,24 @@
 ## 一、推荐阅读路径（主线）
 
 ### 第 0 阶段：先建立全局心智模型
-1. [子专题-01-工具协议与上下文](ClaudeCode-子专题-01-工具协议与上下文.md)
-2. [子专题-02-工具池组装与过滤](ClaudeCode-子专题-02-工具池组装与过滤.md)
-3. [子专题-04-全局权限决策流程](ClaudeCode-子专题-04-全局权限决策流程.md)
+1. [子专题-01-工具协议与上下文](ClaudeCode-子专题-01-工具协议与上下文2.md)
+2. [子专题-02-工具池组装与过滤](ClaudeCode-子专题-02-工具池组装与过滤3.md)
+3. [子专题-04-全局权限决策流程](ClaudeCode-子专题-04-全局权限决策流程4.md)
 
 ### 第 1 阶段：看执行与安全边界
-4. [子专题-03-典型工具执行链](ClaudeCode-子专题-03-典型工具执行链.md)
-5. [子专题-05-Bash专属权限判定](ClaudeCode-子专题-05-Bash专属权限判定.md)
-6. [子专题-06-文件系统权限与路径安全](ClaudeCode-子专题-06-文件系统权限与路径安全.md)
+4. [子专题-03-典型工具执行链](ClaudeCode-子专题-03-典型工具执行链5.md)
+5. [子专题-05-Bash专属权限判定](ClaudeCode-子专题-05-Bash专属权限判定6.md)
+6. [子专题-06-文件系统权限与路径安全](ClaudeCode-子专题-06-文件系统权限与路径安全7.md)
 
 ### 第 2 阶段：看上下文与计划流
-7. [子专题-07-Prompt上下文拼装](ClaudeCode-子专题-07-Prompt上下文拼装.md)
-8. [子专题-08-PlanMode进入退出与计划文件](ClaudeCode-子专题-08-PlanMode进入退出与计划文件.md)
-9. [子专题-09-Task机制与会话状态](ClaudeCode-子专题-09-Task机制与会话状态.md)
+7. [子专题-07-Prompt上下文拼装](ClaudeCode-子专题-07-Prompt上下文拼装8.md)
+8. [子专题-08-PlanMode进入退出与计划文件](ClaudeCode-子专题-08-PlanMode进入退出与计划文件9.md)
+9. [子专题-09-Task机制与会话状态](ClaudeCode-子专题-09-Task机制与会话状态10.md)
 
 ### 第 3 阶段：看会话持久化与记忆体系
-10. [子专题-10-Transcript存储与恢复](ClaudeCode-子专题-10-Transcript存储与恢复.md)
-11. [子专题-11-AutoMemory目录与索引机制](ClaudeCode-子专题-11-AutoMemory目录与索引机制.md)
-12. [子专题-12-指令记忆加载链路](ClaudeCode-子专题-12-指令记忆加载链路.md)
+10. [子专题-10-Transcript存储与恢复](ClaudeCode-子专题-10-Transcript存储与恢复11.md)
+11. [子专题-11-AutoMemory目录与索引机制](ClaudeCode-子专题-11-AutoMemory目录与索引机制12.md)
+12. [子专题-12-指令记忆加载链路](ClaudeCode-子专题-12-指令记忆加载链路13.md)
 
 ---
 
